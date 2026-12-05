@@ -229,7 +229,7 @@ predictefy.com.
 
 ## Portfolio Tracking
 
-- [Polycool](https://polycool.live/?utm_source=predictefy) - Trader tracking platform flagging large trades from Polymarket's busiest half percent of wallets, delivered as Telegram alerts with copy trading options.
+- [Polycool](https://polycoolapp.com) - Mobile app for Polymarket copy trading: copy top traders automatically, follow smart money in real time and trade 30,000+ prediction markets.
 - [Polylerts](https://t.me/Polylerts_bot?utm_source=predictefy) - Free Telegram bot tracking up to 15 Polymarket wallets at once, sending trade alerts and analytical reports to study top traders.
 - [PolyTracker](https://t.me/polytracker0_bot?utm_source=predictefy) - Telegram bot that watches chosen Polymarket wallets and sends notifications on new transactions with market details and direct links.
 
